@@ -1,0 +1,5 @@
+[
+    {"text": "RAG (Retrieval-Augmented Generation) combines the power of retrieval systems with generative models.", "category": "Technology"},
+    {"text": "Local LLMs ensure data privacy by keeping all information on your own hardware.", "category": "Privacy"},
+    {"text": "Vector databases store information as high-dimensional embeddings for semantic search.", "category": "Data Science"}
+]

@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# User databases & exported spreadsheets
+*.db
+*.sqlite
+*.sqlite3
+user_directory*.xlsx
+
+# Caches, logs, and Python artifacts
+__pycache__/
+*.pyc
+cache/
+logs/
+rag_project/rag_project/data/
+
+# Local virtual environments
+.venv/
+venv/
+

@@ -1,0 +1,16 @@
+streamlit
+python-dotenv
+argon2-cffi
+openai
+google-genai
+requests
+faiss-cpu
+numpy
+diskcache
+joblib
+pandas
+openpyxl
+pypdf
+python-docx
+beautifulsoup4
+pillow
